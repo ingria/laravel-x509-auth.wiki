@@ -1,7 +1,5 @@
 **Note:** please don't blindly copy-paste the commands. It's important for you to know what you're doing.
 
-***
-
 ### Generating Certificate Authority:
 
 ```bash
