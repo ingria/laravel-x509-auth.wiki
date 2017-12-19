@@ -56,4 +56,3 @@ protected $routeMiddleware = [
     'auth.x509' => \App\Http\Middleware\X509UsernameAuth::class,
 ];
 ```
-```
