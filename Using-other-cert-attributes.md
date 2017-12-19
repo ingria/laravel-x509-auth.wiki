@@ -1,11 +1,16 @@
 By default, this middleware uses `email` field for authentication. You'll probably want to use other fields, like `id` or `username`. Then just extend this class and implement your own logic by overriding the `getUserFromCert` method.
 
 ## Example
-### Generating certificate
-```
-openssl req -new -utf8 -nameopt multiline,utf8 -newkey rsa:2048 -nodes -keyout client.key -out client.csr -subj '/pseudonym=test'
-```
-Actually, you can use any attribute (even your own).
+### 
+<details>
+  <summary>Generating certificate</summary>
+  
+  ```
+  openssl req -new -utf8 -nameopt multiline,utf8 -newkey rsa:2048 -nodes -keyout client.key -out client.csr -subj '/pseudonym=test'
+  ```
+
+  Actually, you can use any attribute (even your own).
+</details>
 
 ### Creating custom middleware
 
